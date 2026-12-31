@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Altukids — Moda Infantil e Juvenil no Centro de Mairinque/SP. Do bebê ao juvenil, RN a 18: roupas para vestir e presentear, com novidades toda semana." />
+    <meta name="description" content="Altukids — Moda Infantil e Juvenil no Centro de Mairinque/SP. Do bebê ao juvenil, RN a 16: roupas para vestir e presentear, com novidades toda semana." />
     <link rel="icon" href="data:," />
     <title>Altukids · Moda Infantil e Juvenil em Mairinque/SP</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -278,6 +278,43 @@
       .social-links svg { width: 19px; height: 19px; }
       @media (max-width: 860px) { .visit-grid { grid-template-columns: 1fr; } }
 
+      /* ---------- google review ---------- */
+      .hero-rating {
+        display: inline-flex; align-items: center; gap: 7px;
+        text-decoration: none; font-weight: 800; color: var(--muted);
+        padding: 4px 2px;
+      }
+      .hero-rating svg { width: 17px; height: 17px; color: var(--amber); flex: none; }
+      .hero-rating:hover { color: var(--orange-strong); text-decoration: underline; }
+      .google-review {
+        margin-top: 18px; background: var(--surface);
+        border: 1.5px dashed var(--amber); border-radius: var(--radius);
+        padding: 28px; box-shadow: var(--shadow);
+        display: flex; flex-wrap: wrap; align-items: center; gap: 20px 30px;
+      }
+      .google-score { display: flex; align-items: center; gap: 14px; flex: none; }
+      .google-score .score-num {
+        font-family: "Baloo 2", sans-serif; font-weight: 800;
+        font-size: 3rem; line-height: 1; color: var(--navy);
+      }
+      .google-score .stars { display: flex; gap: 2px; color: var(--amber); }
+      .google-score .stars svg { width: 21px; height: 21px; }
+      .google-score .score-label { font-weight: 800; font-size: 0.92rem; color: var(--muted); margin-top: 4px; }
+      .google-review .review-text { flex: 1 1 260px; min-width: 0; }
+      .google-review h3 { font-size: 1.45rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+      .google-review .review-text p { color: var(--muted); max-width: 34rem; }
+      .btn-google {
+        background: var(--surface); color: var(--ink);
+        border: 2px solid var(--line); flex: none;
+        box-shadow: 0 8px 20px rgba(173, 104, 18, 0.12);
+      }
+      .btn-google:hover { border-color: var(--amber); transform: translateY(-1px); }
+      .btn-google svg { width: 21px; height: 21px; }
+      @media (max-width: 720px) {
+        .google-review { padding: 24px 22px; }
+        .google-review .btn-google { flex: 1 1 100%; }
+      }
+
       footer { border-top: 1px solid var(--line); padding: 30px 0 40px; margin-top: 14px; }
       .footer-in { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; }
       .footer-in .brand .logo { width: 46px; height: 46px; }
@@ -313,7 +350,7 @@
           <a class="navlink" href="#faixas">Faixas</a>
           <a class="navlink" href="#pedido">Fazer pedido</a>
           <a class="navlink" href="#visite">Visite a loja</a>
-          <a class="btn btn-whats btn-sm" href="https://wa.me/5511951864078?text=Ol%C3%A1%2C%20Altukids!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20roupas." target="_blank" rel="noopener">
+          <a class="btn btn-whats btn-sm" href="https://wa.me/5511951857883?text=Ol%C3%A1%2C%20Altukids!%20Vim%20pelo%20site%20e%20quero%20saber%20mais%20sobre%20as%20roupas." target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.23 8.23zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28z"/></svg>
             WhatsApp
           </a>
@@ -330,11 +367,11 @@
             <h1>Do bebê ao juvenil, o look certo pra <span class="hl">vestir</span> e <span class="hl2">presentear</span></h1>
             <p class="lead">
               A <strong>Altukids</strong> é a loja de roupas infantis e juvenis do Centro de Mairinque:
-              <strong>moda bebê ao juvenil, do RN aos 18 anos</strong>, com peças para o dia a dia
+              <strong>moda bebê ao juvenil, do RN aos 16 anos</strong>, com peças para o dia a dia
               e para presentear quem você ama.
             </p>
             <div class="chips">
-              <span class="chip"><span class="dot" style="background:var(--orange)"></span>RN a 18 anos</span>
+              <span class="chip"><span class="dot" style="background:var(--orange)"></span>RN a 16 anos</span>
               <span class="chip"><span class="dot" style="background:var(--teal)"></span>Vestir e presentear</span>
               <span class="chip"><span class="dot" style="background:var(--amber)"></span>Novidades toda semana</span>
             </div>
@@ -345,12 +382,16 @@
             <div class="hero-meta">
               <span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-                Rua Antônio Zecchi, 297 · Centro
+                Rua Antonio Zecchi, 297 · Centro
               </span>
               <span class="open-pill" id="open-pill">
                 <span class="pulse" aria-hidden="true"></span>
                 <span id="open-text">Seg–Sex 10h–18h · Sáb 9h–16h</span>
               </span>
+              <a class="hero-rating" href="https://www.google.com/maps/place/Altukids+%7C+Moda+Infantil+e+Juvenil+em+Mairinque/@-23.5472451,-47.1857316,17z/data=!4m14!1m7!3m6!1s0x94cf73f3ea0be3a7:0x80876f535727c4bb!2sAltukids+%7C+Moda+Infantil+e+Juvenil+em+Mairinque!8m2!3d-23.5472451!4d-47.1857316!16s%2Fg%2F11zb_nnn_r" target="_blank" rel="noopener" aria-label="Nota 5,0 no Google, com 21 avaliações — abrir a ficha da Altukids no Google Maps">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                5,0 no Google (21 avaliações)
+              </a>
             </div>
           </div>
           <div class="hero-art">
@@ -363,7 +404,7 @@
       <section id="faixas">
         <div class="wrap">
           <div class="sec-head">
-            <h2>Uma loja pra cada fase, do RN aos 18</h2>
+            <h2>Uma loja pra cada fase, do RN aos 16</h2>
             <p>Escolha a faixa da criança e já monte seu pedido — a mensagem chega pronta no WhatsApp da loja.</p>
             <svg class="squiggle" viewBox="0 0 92 10" fill="none" aria-hidden="true"><path d="M2 6c8-6 14 4 22 0s14-6 22 0 14 4 22 0 14-6 22 0" stroke="#ffb703" stroke-width="4" stroke-linecap="round"/></svg>
           </div>
@@ -390,7 +431,7 @@
               <div class="icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3.5a4.5 4.5 0 0 1 6 0l4 3v13H5v-13l4-3Z"/><path d="M9.5 8v4M14.5 8v4M8.5 20v-4h7v4"/></svg>
               </div>
-              <p class="age">Adolescentes, até 18 anos</p>
+              <p class="age">Adolescentes, até 16 anos</p>
               <h3>Juvenil</h3>
               <p>Looks com a cara dos jovens, para quem já escolhe o próprio estilo — sem sair do Centro de Mairinque.</p>
               <button class="btn btn-ghost btn-sm" type="button" data-faixa="Juvenil">Pedir nessa faixa</button>
@@ -499,7 +540,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
               </div>
               <h3>Endereço</h3>
-              <p>Rua Antônio Zecchi, 297<br />Centro · Mairinque/SP</p>
+              <p>Rua Antonio Zecchi, 297<br />Centro · Mairinque/SP</p>
               <a class="btn btn-orange btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=-23.54724787%2C-47.18573554" target="_blank" rel="noopener">Como chegar</a>
             </div>
             <div class="visit-card">
@@ -518,7 +559,7 @@
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5Z"/></svg>
               </div>
               <h3>Fale com a loja</h3>
-              <p>WhatsApp <strong>(11) 95186-4078</strong> — chame para perguntar tamanhos, novidades e montar seu pedido.</p>
+              <p>WhatsApp <strong>(11) 95185-7883</strong> — chame para perguntar tamanhos, novidades e montar seu pedido.</p>
               <div class="social-links">
                 <a href="https://www.instagram.com/altukidss" target="_blank" rel="noopener">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor"/></svg>
@@ -530,6 +571,30 @@
                 </a>
               </div>
             </div>
+          </div>
+
+          <div class="google-review">
+            <div class="google-score" role="img" aria-label="Nota 5,0 de 5 no Google, com 21 avaliações">
+              <span class="score-num" aria-hidden="true">5,0</span>
+              <span aria-hidden="true">
+                <span class="stars">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.6l2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9L12 2.6Z"/></svg>
+                </span>
+                <span class="score-label">no Google · 21 avaliações</span>
+              </span>
+            </div>
+            <div class="review-text">
+              <h3>Quem já comprou, aprovou</h3>
+              <p>Já comprou na Altukids? Deixe sua avaliação no Google e ajude outras mamães a encontrar a loja.</p>
+            </div>
+            <a class="btn btn-google" href="https://www.google.com/maps/place/Altukids+%7C+Moda+Infantil+e+Juvenil+em+Mairinque/@-23.5472451,-47.1857316,17z/data=!4m14!1m7!3m6!1s0x94cf73f3ea0be3a7:0x80876f535727c4bb!2sAltukids+%7C+Moda+Infantil+e+Juvenil+em+Mairinque!8m2!3d-23.5472451!4d-47.1857316!16s%2Fg%2F11zb_nnn_r" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8Z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5L1.3 17.2C3.3 21.2 7.3 24 12 24Z"/><path fill="#FBBC05" d="M5.2 14.4a7.2 7.2 0 0 1 0-4.8L1.3 6.8a12 12 0 0 0 0 10.4l3.9-2.8Z"/><path fill="#EA4335" d="M12 4.6c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.8 1.3 6.8l3.9 2.8c.9-2.9 3.6-5 6.8-5Z"/></svg>
+              Avalie a gente no Google
+            </a>
           </div>
         </div>
       </section>
@@ -545,9 +610,11 @@
           </span>
         </a>
         <p class="footer-meta">
-          Rua Antônio Zecchi, 297 · Centro · Mairinque/SP<br />
-          <a href="https://wa.me/5511951864078" target="_blank" rel="noopener">WhatsApp (11) 95186-4078</a> ·
-          <a href="https://www.instagram.com/altukidss" target="_blank" rel="noopener">@altukidss</a>
+          Rua Antonio Zecchi, 297 · Centro · Mairinque/SP<br />
+          <a href="https://wa.me/5511951857883" target="_blank" rel="noopener">WhatsApp (11) 95185-7883</a> ·
+          <a href="https://www.instagram.com/altukidss" target="_blank" rel="noopener">@altukidss</a><br />
+          Altukids Moda Infantil e Juvenil · CNPJ 21.900.450/0001-00<br />
+          Responsável: Leandro Pereira Lima
         </p>
       </div>
     </footer>
@@ -559,7 +626,7 @@
 
     <script>
       (function () {
-        var WHATS = "5511951864078";
+        var WHATS = "5511951857883";
         var state = { faixa: "Infantil", finalidade: "vestir" };
 
         var nomeEl = document.getElementById("nome");
